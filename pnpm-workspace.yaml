@@ -1,0 +1,9 @@
+packages:
+  - demos/*
+minimumReleaseAge: 1440
+trustPolicy: no-downgrade
+trustPolicyExclude:
+  - chokidar@4.0.3
+  - vite@6.4.1
+  - @babel/core@7.28.5
+blockExoticSubdeps: true
